@@ -21,7 +21,7 @@ export default function PortfolioPage() {
             </div>
             <h1 className="text-3xl font-bold">Portföy Takibi</h1>
             <p className="text-muted-foreground max-w-md">
-                Bu özellik yakında gelecek! Borsa hesaplarınızı bağlayabilecek ve toplam net değerinizi gerçek zamanlı olarak takip edebileceksiniz.
+                Bu özellik  yakında gelecek! Borsa hesaplarınızı bağlayabilecek ve toplam net değerinizi gerçek zamanlı olarak takip edebileceksiniz.
             </p>
         </div>
     );
